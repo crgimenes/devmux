@@ -20,7 +20,7 @@ A powerful reverse tunnel proxy tool that creates secure tunnels to remote serve
 ```bash
 git clone https://github.com/crgimenes/devmux.git
 cd devmux
-go build -o devmux .
+go build -o devmux ./cmd/devmux
 ```
 
 Requirements: Go 1.27 or higher, SSH access to a remote server, a key in

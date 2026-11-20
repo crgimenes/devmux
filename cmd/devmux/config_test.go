@@ -30,7 +30,7 @@ func writeConfig(t *testing.T, text string) string {
 }
 
 func TestLoadConfigSample(t *testing.T) {
-	confs, err := loadConfig("devmux_init.filo")
+	confs, err := loadConfig("../../devmux_init.filo")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -194,7 +194,7 @@ func TestRecentExchangesAndFind(t *testing.T) {
 
 func TestScreenDraws(t *testing.T) {
 	t.Setenv("XDG_STATE_HOME", t.TempDir())
-	confs, err := loadConfig("devmux_init.filo")
+	confs, err := loadConfig("../../devmux_init.filo")
 	if err != nil {
 		t.Fatal(err)
 	}
