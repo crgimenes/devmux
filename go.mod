@@ -3,7 +3,7 @@ module devmux
 go 1.27.4
 
 require (
-	github.com/crgimenes/filo v0.1.4
+	github.com/crgimenes/filo v0.1.5
 	github.com/crgimenes/filo-term-go v0.0.5
 	github.com/kevinburke/ssh_config v1.6.0
 	golang.org/x/crypto v0.59.0
