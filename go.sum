@@ -1,7 +1,7 @@
 github.com/crgimenes/filo v0.1.5 h1:4QvSVV2Ga5SESoL/7drQsb2pPK2Pwwgt8ZCvlS1QxZ0=
 github.com/crgimenes/filo v0.1.5/go.mod h1:at6YbdrYygETZYeRNlqb5MwDHudvAnCHRIlMnfhaM14=
-github.com/crgimenes/filo-term-go v0.0.7 h1:GMPEmi0RVdR4zTi9xm5qs5bF98iO2McAG19BoVQPTGo=
-github.com/crgimenes/filo-term-go v0.0.7/go.mod h1:aBGfTYRGwwEHWsgUFdrENmNIdyHyfEkLbsi6Iu5QDHY=
+github.com/crgimenes/filo-term-go v0.0.8 h1:uyxhZg8ZYwYceqy9mbhVQGpNtlI43FGo+b9lxWBjPWI=
+github.com/crgimenes/filo-term-go v0.0.8/go.mod h1:nqMJ4esoZN2+h9G0HiNwCHPRM2kWkquLHB5AdmSoMIA=
 github.com/kevinburke/ssh_config v1.6.0 h1:J1FBfmuVosPHf5GRdltRLhPJtJpTlMdKTBjRgTaQBFY=
 github.com/kevinburke/ssh_config v1.6.0/go.mod h1:q2RIzfka+BXARoNexmF9gkxEX7DmvbW9P4hIVx2Kg4M=
 golang.org/x/crypto v0.61.0 h1:+NM0C+V6ik1W6g+IfnOCluS/oMe9xRcsUPWL5QRmLqU=
