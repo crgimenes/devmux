@@ -6,7 +6,7 @@ require (
 	github.com/crgimenes/filo v0.1.6
 	github.com/crgimenes/filo-term-go v0.0.8
 	github.com/kevinburke/ssh_config v1.6.0
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 )
 
 require (
